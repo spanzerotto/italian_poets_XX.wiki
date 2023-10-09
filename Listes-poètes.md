@@ -4,6 +4,8 @@
 
 [Poètes du XX]: https://it.wikipedia.org/wiki/Categoria:Poeti_italiani_del_XX_secolo
 
+La liste des poètes italien(ne)s du XXème siècle compte 1'461 résultats. Cinq auteurs ont été choisit parmi les autres pour être pris en considération plus de voisin.
+
 ## Individus
 -----------
 * [Leonardo Sinisgalli]
