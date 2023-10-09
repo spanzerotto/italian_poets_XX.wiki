@@ -41,6 +41,12 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Série
 
 ### _Périodiques_ (?)
+----------
+* Nom
+* Année de fondation
+* Fondateur
+* Lieu de fondation
+* Type
 
 ## Relations entre objets
 ----------
