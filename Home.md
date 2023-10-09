@@ -12,7 +12,9 @@ En effet, en identifiant les particularités de chaque expérience poétique pri
 
 ## Phase exploratoire
 
-### Listes poètes
-### [Catalogue des informations]
+### * [Listes poètes]
+### * [Catalogue des informations]
 
 [Catalogue des informations]: https://github.com/spanzerotto/italian_poets_XX/wiki/Catalogue-des-informations
+
+[Listes poètes]: https://github.com/spanzerotto/italian_poets_XX/wiki/Listes-po%C3%A8tes
