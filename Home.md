@@ -1,4 +1,5 @@
 Les poètes italiens dans le XXème siècle
+
 Ce projet se concentre sur le paysage poétique italien du 20e siècle.
 En effet, le ‘900 est présenté comme une période de nombreuses productions littéraires de nature diverse, appartenant à des courants et/ou des revues disparates. 
 Ce qui veut intéresser ce travail, c'est le rôle de la politique dans ces productions, avec un accent particulier, comme prévu, sur la poésie. 
