@@ -13,8 +13,6 @@ En effet, en identifiant les particularités de chaque expérience poétique pri
 ## Phase exploratoire
 
 ### Listes poètes
-### Catalogue des informations
+### [Catalogue des informations]
 
-Grâce aux données biographiques des poètes et aux particularités des classes prises en compte (lieu de naissance, universités fréquentées, premières œuvres publiées), un modèle structuré pourra être créé, dans lequel leur position dans ce même groupe, leur rôle, les relations eues, et leur fréquentation ou appartenance à des organisations, des institutions ou des courants littéraires seront mis en évidence.
-
-Ce catalogue regroupe les principales classes d'objets individuées, chacune avec ses proprietées. 
+[Catalogue des informations]: https://github.com/spanzerotto/italian_poets_XX/wiki/Catalogue-des-informations
