@@ -12,4 +12,5 @@ En effet, en identifiant les particularités de chaque expérience poétique pri
 
 ## Phase exploratoire
 
-# Catalogue des informations
+### Listes poètes
+### Catalogue des informations
