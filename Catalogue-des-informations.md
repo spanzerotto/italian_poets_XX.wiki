@@ -11,10 +11,12 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Nom
 * Date de naissance
 * Lieu de naissance
-* Origine
+* Origine: spécificité sur l'origine familale?
 * Études supérieur
-* Activité politique
-* Contribution sur périodiques
+* Activité politique: adhésion à un parti politique?
+* Contribution sur périodiques: est-ce que l'auteur à publié des écrits sur des revues, journaux, ou autre type de périodiques?
+
+
 
 ### Lieu d'origine
 ----------
@@ -37,8 +39,8 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Éditeur
 * Année
 * Lieu
-* Type
-* Série
+* Type: à definir le genre de ouvrage (réceuil de poèmes, roman, essai critique, etc.)
+* Série: est-ce que l'oeuvre fait partie d'une série, d'une collection?
 
 ### _Périodiques_ (?)
 ----------
@@ -46,7 +48,7 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Année de fondation
 * Fondateur
 * Lieu de fondation
-* Type
+* Type: quel type de périodique c'est? (Journal, revue littéraire, revue artistique, etc.)
 
 ## Relations entre objets
 ----------
