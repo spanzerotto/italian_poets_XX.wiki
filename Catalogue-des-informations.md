@@ -67,5 +67,5 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Oeuvre a été publié dans Lieu: _Dietro il paesaggio a été publié à Milano_
 * Personne a collaboré à Périodique: _Edoardo Sanguineti a collaboré à Il Lavoro_
 * Périodique a siège dans Lieu: _Il Giorno a siège à Milano_
-* Maison d'édition a publié OUvrage: _Lampugnani Nigri a publié Il catalogo è questo_
+* Maison d'édition a publié Ouvrage: _Lampugnani Nigri a publié Il catalogo è questo_
 * Maison d'édition a siège dans Lieu: _Magenta a siège à Varese_
