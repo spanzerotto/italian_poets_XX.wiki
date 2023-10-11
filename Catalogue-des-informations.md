@@ -42,6 +42,12 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Type: à definir le genre de ouvrage (réceuil de poèmes, roman, essai critique, etc.)
 * Série: est-ce que l'oeuvre fait partie d'une série, d'une collection?
 
+### Maison d'édition
+----------
+* Nom
+* Siège
+* Année de fondation
+
 ### Périodique
 ----------
 * Nom
@@ -54,10 +60,12 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 
 ## Relations entre objets
 ----------
-* Personne est née dans lieu: _Leonardo Sinisgalli est née à Montemurro_
-* Personne a étudié dans institut: _Giovanni Raboni a étudie à l'Université de Milan_
+* Personne est née dans lieu: _Leonardo Sinisgalli est né à Montemurro_
+* Personne a étudié dans institut: _Giovanni Raboni a étudié à l'Université de Milan_
 * Institut est dans lieu: _Université de Rome est à Rome_
-* Personne a publié Ouvrage: _Carlo Levi a publié Cristo si è fermato ad Eboli_
+* Personne a écrit Ouvrage: _Carlo Levi a écrit Cristo si è fermato ad Eboli_
 * Oeuvre a été publié dans Lieu: _Dietro il paesaggio a été publié à Milano_
 * Personne a collaboré à Périodique: _Edoardo Sanguineti a collaboré à Il Lavoro_
 * Périodique a siège dans Lieu: _Il Giorno a siège à Milano_
+* Maison d'édition a publié OUvrage: _Lampugnani Nigri a publié Il catalogo è questo_
+* Maison d'édition a siège dans Lieu: _Magenta a siège à Varese_
