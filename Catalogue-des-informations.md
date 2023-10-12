@@ -1,6 +1,6 @@
 # Catalogue des informations
 
-Grâce aux données biographiques des poètes et aux particularités des classes prises en compte (lieu de naissance, universités fréquentées, oeuvres, maison d'édition, périodiques, partis politiques ), un modèle structuré pourra être créé, dans lequel leur position dans ce même groupe, leur rôle, les relations eues, et leur fréquentation ou appartenance à des organisations, des institutions ou des courants littéraires seront mis en évidence.
+Grâce aux données biographiques des poètes et aux particularités des classes prises en compte (lieu de naissance, universités fréquentées, oeuvres, maison d'édition, périodiques, partis politiques), un modèle structuré pourra être créé, dans lequel leur position dans ce même groupe, leur rôle, les relations eues, et leur fréquentation ou appartenance à des organisations, des institutions ou des courants littéraires seront mis en évidence.
 Dans ce catalogue sont exposées les principaux classes d'objets qui ont été individuées, chacune avec ses proprietés. 
 
 ## Objets (avec proprieté)
@@ -56,7 +56,7 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 
 **Attention**: Les périodiques pris en compte sont uniquement ceux qui dans la page Wikipedia de l'auteur ont un lien URL direct. Périodiques mentionnés mais disposant pas de ce lien n'ont pas été objet de l'enquête.
 
-###Parti politique
+### Parti politique
 ----------
 *Nom
 *Sigle
