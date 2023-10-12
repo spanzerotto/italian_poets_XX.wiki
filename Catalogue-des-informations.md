@@ -58,10 +58,10 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 
 ### Parti politique
 ----------
-*Nom
-*Sigle
-*Collocation: quelle est l'orientation politique?
-*Année de fondation
+* Nom
+* Sigle
+* Collocation: quelle est l'orientation politique?
+* Année de fondation
 
 ## Relations entre objets
 ----------
