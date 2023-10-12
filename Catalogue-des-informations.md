@@ -1,6 +1,6 @@
 # Catalogue des informations
 
-Grâce aux données biographiques des poètes et aux particularités des classes prises en compte (lieu de naissance, universités fréquentées, premières œuvres publiées), un modèle structuré pourra être créé, dans lequel leur position dans ce même groupe, leur rôle, les relations eues, et leur fréquentation ou appartenance à des organisations, des institutions ou des courants littéraires seront mis en évidence.
+Grâce aux données biographiques des poètes et aux particularités des classes prises en compte (lieu de naissance, universités fréquentées, oeuvres, maison d'édition, périodiques, partis politiques ), un modèle structuré pourra être créé, dans lequel leur position dans ce même groupe, leur rôle, les relations eues, et leur fréquentation ou appartenance à des organisations, des institutions ou des courants littéraires seront mis en évidence.
 Dans ce catalogue sont exposées les principaux classes d'objets qui ont été individuées, chacune avec ses proprietés. 
 
 ## Objets (avec proprieté)
@@ -15,8 +15,6 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Études supérieur
 * Activité politique: adhésion à un parti politique?
 * Contribution sur périodiques: est-ce que l'auteur à publié des écrits sur des revues, journaux, ou autre type de périodiques?
-
-
 
 ### Lieu
 ----------
@@ -58,6 +56,13 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 
 **Attention**: Les périodiques pris en compte sont uniquement ceux qui dans la page Wikipedia de l'auteur ont un lien URL direct. Périodiques mentionnés mais disposant pas de ce lien n'ont pas été objet de l'enquête.
 
+###Parti politique
+----------
+*Nom
+*Sigle
+*Collocation: quelle est l'orientation politique?
+*Année de fondation
+
 ## Relations entre objets
 ----------
 * Personne est née dans lieu: _Leonardo Sinisgalli est né à Montemurro_
@@ -69,3 +74,5 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Périodique a siège dans Lieu: _Il Giorno a siège à Milano_
 * Maison d'édition a publié Ouvrage: _Lampugnani Nigri a publié Il catalogo è questo_
 * Maison d'édition a siège dans Lieu: _Magenta a siège à Varese_
+* Personne a milité dans Parti politique: _Carlo Levi a milité dans le Partito d'Azione_
+* Périodique est journal officiel de Parti politique: _L'Unità était le journal officiel du Partito Comunista Italiano_
