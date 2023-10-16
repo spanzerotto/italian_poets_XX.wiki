@@ -12,6 +12,16 @@ En effet, en identifiant les particularités de chaque expérience poétique pri
 
 En effet, on peut se demander si le contexte de naissance a favorisé un positionnement politique particulier, si la fréquentation de certaines écoles a suscité un engagement militant plus important, et si les contributions dans les revues ont été le symptôme et l'expression d'un certain consensus ou d'une certaine dissidence politique. Ces aspects doivent donc être transférés dans la production poétique des auteurs en question, afin que l'on puisse ultérieurement enquêter sur l'explicitation et la visibilité de ces attitudes.
 
+## Questions de recherche
+----------
+* Contexte d'origine des poètes: temps et lieu
+* Études academiques
+* Correspondances
+* Publications: première oeuvre et contribution dans périodiques
+* Activité politique des poètes, entre adhésion aux partis et contributions à périodiques partitiques (à considérer aussi la participation dans la/les guerre-s mondiale-s?)
+* Réception et autorité écrivaine: einsegnement et prix littéraires (+ rôle dans la jurie?)
+* En dehors de la production poétique: autres occupations et activités
+
 ## Phase exploratoire
 
 ### [Listes poètes]
