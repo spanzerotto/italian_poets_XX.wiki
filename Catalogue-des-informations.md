@@ -5,7 +5,7 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 
 ## Objets (avec proprieté)
 
-### Personne
+### Personne: informations biographiques des poètes (et autres ev. acteurs)
 ----------
 * Prénom
 * Nom
@@ -16,7 +16,7 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Activité politique: adhésion à un parti politique?
 * Contribution sur périodiques: est-ce que l'auteur à publié des écrits sur des revues, journaux, ou autre type de périodiques?
 
-### Lieu
+### Lieu: lieux géographiques 
 ----------
 * Nom
 * Type
@@ -24,14 +24,14 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Latitude
 * Longitude
 
-### Institution
+### Institution: organisation d'études 
 ----------
 * Nom
 * Type
 * Siège
 * Fondation
 
-### Ouvrage
+### Ouvrage: ouvrage littéraire 
 ----------
 * Titre
 * Éditeur
@@ -40,13 +40,13 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Type: à definir le genre de ouvrage (réceuil de poèmes, roman, essai critique, etc.)
 * Série: est-ce que l'oeuvre fait partie d'une série, d'une collection?
 
-### Maison d'édition
+### Maison d'édition: entité qui a publié les ouvrages
 ----------
 * Nom
 * Siège
 * Année de fondation
 
-### Périodique
+### Périodique: organe de diffusion en papier publiant des contributions (articles) de diverses personnes
 ----------
 * Nom
 * Année de fondation
@@ -56,7 +56,7 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 
 **Attention**: Les périodiques pris en compte sont uniquement ceux qui dans la page Wikipedia de l'auteur ont un lien URL direct. Périodiques mentionnés mais disposant pas de ce lien n'ont pas été objet de l'enquête.
 
-### Parti politique
+### Parti politique: entité politique qui se active dans la société pour l'améliorer selon ses propres principes, valeurs et visions
 ----------
 * Nom
 * Sigle
