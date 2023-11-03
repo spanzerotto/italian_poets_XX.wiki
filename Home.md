@@ -26,7 +26,10 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 
 ### [Listes poètes]
 ### [Catalogue des informations]
+### [Modèle logique]
 
 [Catalogue des informations]: https://github.com/spanzerotto/italian_poets_XX/wiki/Catalogue-des-informations
 
 [Listes poètes]: https://github.com/spanzerotto/italian_poets_XX/wiki/Listes-po%C3%A8tes
+
+[Modèle logique]: https://github.com/spanzerotto/italian_poets_XX/wiki/Mod%C3%A8le-logique
