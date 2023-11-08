@@ -4,7 +4,7 @@ appellation(pk_appellation, fk_person, name, definition)
 
 birth(pk_birth, date, fk_geographical_place)
 
-geographical_place(pk_geographical_place, name, definition, longitude, latitude)
+geographical_place(pk_geographical_place, name, definition, longitude, latitude, region)
 
 geographical_place_type(pk_geographical_place_type, name, definition)
 
