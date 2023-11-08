@@ -24,4 +24,4 @@ party(pk_party, name, alignment, acronym, foundation_date)
 
 appartenence(pk_appartenence, begin_date, end_date, fk_party, fk_newspaper, fk_person)
 
-contribution(pk_contribution, begin_date, end_date, quantity, fk_person, fk_newspaper)
+contribution(pk_contribution, begin_date, end_date, fk_person, fk_newspaper)
