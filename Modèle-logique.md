@@ -22,6 +22,6 @@ newspaper(pk_newspaper, name, fk_geographical_place)
 
 party(pk_party, name, alignment)
 
-appartenence(pk_appartenence, begin date, end date, fk_party, fk_newspaper, fk_person)
+appartenence(pk_appartenence, begin_date, end_date, fk_party, fk_newspaper, fk_person)
 
-contribution(pk_contribution, period, quantity, fk_person, fk_newspaper)
+contribution(pk_contribution, begin_date, end_date, quantity, fk_person, fk_newspaper)
