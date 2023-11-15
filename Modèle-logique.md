@@ -12,16 +12,20 @@ institution(pk_institution, name, definition, fk_geographical_place, foundation_
 
 pursuit(pk_pursuit, begin_date, end_date, fk_person, fk_institution)
 
-book(pk_book, title, type, fk_person, fk_publication, fk_editor)
+bibliographic_object(pk_bibliographic_object, title, type, date_of_publication, fk_implication, fk_editor)
 
-publication(pk_publication, date)
+implication(pk_implication, type of relationship, fk_person, fk_bibliographic_object)
 
-editor(pk_editor, name,foundation_date, fk_geographical_place)
+editor(pk_editor, name, foundation_date, fk_geographical_place)
 
-newspaper(pk_newspaper, name, fk_geographical_place, description, foundation_date, stop_publication_date)
+newspaper(pk_newspaper, name, description, foundation_date, stop_publication_date)
+
+reference(pk_reference, begin_date, end_date, notes)
+
+location(pk_location, begin_date, end_date, fk_newspaper, fk_geographical_place)
 
 party(pk_party, name, alignment, acronym, foundation_date)
 
-appartenence(pk_appartenence, begin_date, end_date, fk_party, fk_newspaper, fk_person)
+membership(pk_membership, begin_date, end_date, fk_party, fk_person)
 
 contribution(pk_contribution, begin_date, end_date, fk_person, fk_newspaper)
