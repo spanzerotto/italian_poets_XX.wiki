@@ -20,7 +20,7 @@ editor(pk_editor, name, foundation_date, fk_geographical_place)
 
 newspaper(pk_newspaper, name, description, foundation_date, stop_publication_date)
 
-reference(pk_reference, begin_date, end_date, notes)
+reference(pk_reference, begin_date, end_date, notes, fk_newspaper, fk_party)
 
 location(pk_location, begin_date, end_date, fk_newspaper, fk_geographical_place)
 
