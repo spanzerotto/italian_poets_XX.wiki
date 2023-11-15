@@ -10,7 +10,7 @@ geographical_place_type(pk_geographical_place_type, name, definition)
 
 institution(pk_institution, name, definition, fk_geographical_place, foundation_date)
 
-pursuit(pk_pursuit, begin_date, end_date, fk_person, fk_institution)
+pursuit(pk_pursuit, begin_date, end_date, faculty, fk_person, fk_institution)
 
 bibliographic_object(pk_bibliographic_object, title, type, date_of_publication, fk_implication, fk_editor)
 
