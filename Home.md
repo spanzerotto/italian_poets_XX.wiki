@@ -27,7 +27,7 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 ### [Listes poètes]
 ### [Catalogue des informations]
 ### [Modèle logique]
-### [Commentaire au modèle conceptuel (MCD)]
+### [Commentaire au modèle conceptuel (MCD) ]
 
 [Catalogue des informations]: https://github.com/spanzerotto/italian_poets_XX/wiki/Catalogue-des-informations
 
@@ -35,4 +35,4 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 
 [Modèle logique]: https://github.com/spanzerotto/italian_poets_XX/wiki/Mod%C3%A8le-logique
 
-[Commentarie au modèle conceptuel (MCD)]: https://github.com/spanzerotto/italian_poets_XX/wiki/Commentaire-au-Mod%C3%A8le-conceptuel-(MCD)
+[Commentarie au modèle conceptuel (MCD) ]: https://github.com/spanzerotto/italian_poets_XX/wiki/Commentaire-au-Mod%C3%A8le-conceptuel-(MCD)
