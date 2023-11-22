@@ -34,4 +34,5 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 [Listes poètes]: https://github.com/spanzerotto/italian_poets_XX/wiki/Listes-po%C3%A8tes
 
 [Modèle logique]: https://github.com/spanzerotto/italian_poets_XX/wiki/Mod%C3%A8le-logique
+
 [Commentarie au modèle conceptuel (MCD)]: https://github.com/spanzerotto/italian_poets_XX/wiki/Commentaire-au-Mod%C3%A8le-conceptuel-(MCD)
