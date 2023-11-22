@@ -38,7 +38,7 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Année
 * Lieu
 * Type: à definir le genre de ouvrage (réceuil de poèmes, roman, essai critique, etc.)
-* Série: est-ce que l'oeuvre fait partie d'une série, d'une collection?
+* _Série: est-ce que l'oeuvre fait partie d'une série, d'une collection?_
 
 ### Maison d'édition: entité qui a publié les ouvrages
 ----------
