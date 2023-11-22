@@ -128,7 +128,7 @@ Persistent item
 
 ### Description
 
-A publishing house that publishies a literary work. However, the editor can also be just a single person that doesn't have (maybe yet) his own enterprise, but just a studio. Not everytime a bibiographic object has an editor: works can also be self-publishied (is the case of the book of poems _Cuore _ by Leonardo Sinisgalli).
+A publishing house that publishies a literary work. However, the editor can also be just a single person that doesn't have (maybe yet) his own enterprise, but just a studio. Not everytime a bibiographic object has an editor: works can also be self-publishied (is the case of the book of poems *Cuore* by Leonardo Sinisgalli)
 
 ### Properties
 
