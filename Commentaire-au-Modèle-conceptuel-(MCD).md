@@ -148,13 +148,27 @@ A periodic paper that is specialized in some sectors or aspects of the world: cu
 
 Name, description (which type of paper is it -review, journal, newspaper- and what is its theme), foundation date, stop publication date.
 
+## Location
+
+### Type
+
+Temporal entity
+
+### Description
+
+The headquarter of a newspaper is based in a specific geographical place. However, it is not stationary for all the time of existence of the newspaper: there are cases where a newspaper changes place of its headquarter.
+
+### Properties
+
+Begin date, end date.
+
 ## Contribution
 
 ### Type
 
 Temporal entity
 
-### Descritpion
+### Description
 
 Express the contribution that a person brings to a newspaper, usually via the writing of articles or commentary (but can also be a financiar contribution or an engagement in the editorial staff).
 
