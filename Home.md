@@ -27,12 +27,12 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 ### [Listes poètes]
 ### [Catalogue des informations]
 ### [Modèle conceptuel]
-### [Commentarie au modèle conceptuel]
+### [Commentaire au modèle conceptuel]
 
 [Catalogue des informations]: https://github.com/spanzerotto/italian_poets_XX/wiki/Catalogue-des-informations
 
 [Listes poètes]: https://github.com/spanzerotto/italian_poets_XX/wiki/Listes-po%C3%A8tes
 
-[Modèle logique]: https://github.com/spanzerotto/italian_poets_XX/wiki/Mod%C3%A8le-logique
+[Modèle conceptuel]: https://github.com/spanzerotto/italian_poets_XX/wiki/Mod%C3%A8le-logique
 
 [Commentaire au modèle conceptuel]: https://github.com/spanzerotto/italian_poets_XX/wiki/Commentaire-au-Mod%C3%A8le-conceptuel-(MCD)
