@@ -18,6 +18,8 @@ Name, definition (based on the wikipedia page, express the major activities and 
 
 ### Type
 
+Persistent item
+
 ### Description
 
 Name that identifies the person. Not everytime -and those are the cases for which is interesting to have this class- correspond to the registry name.
@@ -72,6 +74,8 @@ Name, longitude, latitude, region (which region of its State it belongs).
 
 ### Type
 
+Persistent item
+
 ### Description
 
 Express the typology of the place, depending on its size and population. For example, a place can be a small village, a municipality or a big metropolitan city. Is related -since it specifies- to a geographical place.
@@ -109,6 +113,8 @@ A literary product of the human intellect that has been publied in one -or more-
 Title, type of literary work (form -poem, prose, or a mix of the two- and eventually category -novel, essay, epistles, ...-), date of publication.
 
 ## Implication
+
+category relationship
 
 ### Type
 
