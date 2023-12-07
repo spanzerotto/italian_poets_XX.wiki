@@ -28,7 +28,7 @@ Name that identifies the person. Not everytime -and those are the cases for whic
 
 Name, definition (explication or motivation)
 
-## Institution
+## Organisation
 
 ### Type
 
@@ -36,13 +36,13 @@ Persistent item
 
 ### Description
 
-Institution of studies
+Organization that regroups humans for a specific reason (delared in the property "type").
 
 ### Properties
 
-Name, definition (what kind of school is it? University, professional school, ...), foundation date.
+Name, acronym, type (party, university, editor) definition, foundation date.
 
-## Pursuit
+## Studies
 
 ### Type
 
@@ -50,11 +50,11 @@ Temporal entity
 
 ### Description
 
-The studies undertaken by the person. Relates the person to the institution of studies, expressing the period and the subject of the studies.
+The studies undertaken by the person. Relates the person to the institution of studies (class "Organisation"), expressing the period and the subject of the studies.
 
 ### Properties
 
-Begin date, end date (period of studies), faculty.
+Faculty, begin date, end date (period of studies).
 
 ## Geographical place
 
@@ -110,7 +110,7 @@ A literary product of the human intellect that has been publied in one -or more-
 
 ### Properties
 
-Title, type of literary work (form -poem, prose, or a mix of the two- and eventually category -novel, essay, epistles, ...-), date of publication.
+Title, type of literary work (form -poem, prose, or a mix of the two- and eventually category -novel, essay, epistles, ...-), date of publication, series.
 
 ## Implication
 
@@ -126,21 +126,7 @@ Relates the person to the bibliographic object. A person can be implied in a lit
 
 Type of relationship.
 
-## Editor
-
-### Type
-
-Persistent item
-
-### Description
-
-A publishing house that publishies a literary work. However, the editor can also be just a single person that doesn't have (maybe yet) his own enterprise, but just a studio. Not everytime a bibiographic object has an editor: works can also be self-publishied (is the case of the book of poems *Cuore* by Leonardo Sinisgalli)
-
-### Properties
-
-Name, foundation date. Plus, is related to the geographical place, that express the place of his headquarter.
-
-## Newspaper
+## Periodical
 
 ### Type
 
@@ -152,7 +138,7 @@ A periodic paper that is specialized in some sectors or aspects of the world: cu
 
 ### Properties
 
-Name, description (which type of paper is it -review, journal, newspaper- and what is its theme), foundation date, stop publication date.
+Name, type (which type of paper is it -review, journal, newspaper-), description (what is its theme or subject), foundation date, stop publication date.
 
 ## Location
 
@@ -162,7 +148,7 @@ Temporal entity
 
 ### Description
 
-The headquarter of a newspaper is based in a specific geographical place. However, it is not stationary for all the time of existence of the newspaper: there are cases where a newspaper changes place of its headquarter.
+The headquarter of a periodical is based in a specific geographical place. However, it is not stationary for all the time of existence of the periodical: there are cases where a periodical changes place of its headquarter.
 
 ### Properties
 
@@ -182,19 +168,19 @@ Express the contribution that a person brings to a newspaper, usually via the wr
 
 Begin date, end date.
 
-## Party
+## Alignement
 
 ### Type
 
-Persistent item
+Temporal item
 
 ### Description
 
-A political entity that pursuit the objectif of managing the political power in a territory.
+The positioning of the party in the political spectre, following the categories of left, centre and right.
 
 ### Properties
 
-Name, alignement (positioning in the political spectre following the categories of left, centre and right), acrnoym, foundation date. 
+Description, begin date, end date.
 
 ## Reference
 
@@ -204,7 +190,7 @@ Temporal entity
 
 ### Description
 
-Express the relationship between newspaper and party. A newspaper can be linked in many ways to one party in a specific period of time.
+Expresses the relationship between periodical and organisation (party). A paper can be linked in many ways (see the examples of the property "note") to one party in a specific period of time.
 
 ### Properties
 
@@ -218,7 +204,7 @@ Temporal entity
 
 ### Description
 
-Express the relation between person and party, so the period of time a person militates in (or is linked with) a party.
+Express the relation between person and organisation (party), so the period of time a person militates in (or is linked with) a party.
 
 ### Properties
 
