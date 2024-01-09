@@ -36,7 +36,7 @@ Persistent item
 
 ### Description
 
-Organization that regroups humans for a specific reason (delared in the property "type").
+Organization that regroups humans for a specific reason (declared in the property "type").
 
 ### Properties
 
