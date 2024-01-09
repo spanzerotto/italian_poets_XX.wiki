@@ -27,7 +27,13 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 ### [Listes poètes]
 ### [Catalogue des informations]
 ### [Modèle conceptuel]
+
+## Création de la base de données
+
 ### [Commentaire au modèle conceptuel]
+
+## Récuperation et analyse des données existantes
+
 
 [Catalogue des informations]: https://github.com/spanzerotto/italian_poets_XX/wiki/Catalogue-des-informations
 
