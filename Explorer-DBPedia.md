@@ -2,7 +2,11 @@
 
 [Poètes du XX]
 
+Renvoi à la [page des listes]
+
 [Poètes du XX]: https://it.wikipedia.org/wiki/Categoria:Poeti_italiani_del_XX_secolo
+
+[page des listes]: https://github.com/spanzerotto/italian_poets_XX/wiki/Listes-po%C3%A8tes
 
 # Liste DBPedia des poètes italiens
 
