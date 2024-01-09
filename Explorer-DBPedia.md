@@ -1,4 +1,4 @@
-# Liste Wikipedia des poètes italiens du XXème
+## Liste Wikipedia des poètes italiens du XXème
 
 [Poètes du XX]
 
@@ -8,7 +8,7 @@ Renvoi à la [page des listes]
 
 [page des listes]: https://github.com/spanzerotto/italian_poets_XX/wiki/Listes-po%C3%A8tes
 
-# Liste DBPedia des poètes italiens
+## Liste DBPedia des poètes italiens
 
 [Poètes italiens]
 
