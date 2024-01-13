@@ -24,6 +24,6 @@ location(pk_location, begin_date, end_date, fk_periodical, fk_geographical_place
 
 membership(pk_membership, begin_date, end_date, fk_organisation, fk_person)
 
-alignement(pk_alignement, descritpion, begin_date, end_date, fk_organisation)
+alignement(pk_alignement, description, begin_date, end_date, fk_organisation)
 
 contribution(pk_contribution, begin_date, end_date, fk_person, fk_periodical)
