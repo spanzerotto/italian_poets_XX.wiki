@@ -58,3 +58,6 @@ WHERE description LIKE '%political%' OR '%literary%'
 
 
 This query illustrate which person contribued to a newspaper of political or literary type.
+
+# SQL's views
+
