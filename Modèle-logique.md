@@ -8,24 +8,22 @@ geographical_place(pk_geographical_place, name, longitude, latitude, region, fk_
 
 geographical_place_type(pk_geographical_place_type, name, definition)
 
-institution(pk_institution, name, definition, fk_geographical_place, foundation_date)
+organisation(pk_organisation, name, acronym, type, foundation_date, fk_geographical_place)
 
-pursuit(pk_pursuit, begin_date, end_date, faculty, fk_person, fk_institution)
+studies(pk_studies, begin_date, end_date, faculty, fk_person, fk_organisation)
 
-bibliographic_object(pk_bibliographic_object, title, type, date_of_publication, fk_implication, fk_editor)
+bibliographic_object(pk_bibliographic_object, title, type, date_of_publication, fk_organisation)
 
 implication(pk_implication, type of relationship, fk_person, fk_bibliographic_object)
 
-editor(pk_editor, name, foundation_date, fk_geographical_place)
+periodical(pk_periodical, name, type, description, foundation_date, stop_publication_date)
 
-newspaper(pk_newspaper, name, description, foundation_date, stop_publication_date)
+reference(pk_reference, begin_date, end_date, notes, fk_periodical, fk_organisation)
 
-reference(pk_reference, begin_date, end_date, notes, fk_newspaper, fk_party)
+location(pk_location, begin_date, end_date, fk_periodical, fk_geographical_place)
 
-location(pk_location, begin_date, end_date, fk_newspaper, fk_geographical_place)
+membership(pk_membership, begin_date, end_date, fk_organisation, fk_person)
 
-party(pk_party, name, alignment, acronym, foundation_date)
+alignement(pk_alignement, descritpion, begin_date, end_date, fk_organisation)
 
-membership(pk_membership, begin_date, end_date, fk_party, fk_person)
-
-contribution(pk_contribution, begin_date, end_date, fk_person, fk_newspaper)
+contribution(pk_contribution, begin_date, end_date, fk_person, fk_periodical)
