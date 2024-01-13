@@ -1,5 +1,9 @@
 # Commentaire au Modèle conceptuel (MCD)
 
+Le modèle conceptuel crée avec drawio (trouvable sur la page [code] du repository) est constitué d'un total de 15 classes d'objet, dont 6 Persistent items, 7 Temporal entities et 1 Cateogory relationship. Le commentaire au modèle conceptuel sera effectué en anglais, de façon telle de mieux suivre la terminologie appliée. 
+
+[code]: 
+
 ## Person
 
 ### Type
@@ -40,7 +44,7 @@ Organization that regroups humans for a specific reason (declared in the propert
 
 ### Properties
 
-Name, acronym, type (party, university, editor) definition, foundation date.
+Name, acronym, type (party, university, editor), foundation date.
 
 ## Studies
 
@@ -106,17 +110,17 @@ Persistent item
 
 ### Description
 
-A literary product of the human intellect that has been publied in one -or more- edition-s. 
+A literary product of the human intellect that has been publied. 
 
 ### Properties
 
-Title, type of literary work (form -poem, prose, or a mix of the two- and eventually category -novel, essay, epistles, ...-), date of publication, series.
+Title, type of literary work (form -poem, prose, or a mix of the two- and eventually category -novel, essay, epistles, ...-), date of publication.
 
 ## Implication
 
-category relationship
-
 ### Type
+
+Category relationship
 
 ### Description
 
@@ -172,7 +176,7 @@ Begin date, end date.
 
 ### Type
 
-Temporal item
+Temporal entity
 
 ### Description
 
@@ -190,7 +194,7 @@ Temporal entity
 
 ### Description
 
-Expresses the relationship between periodical and organisation (party). A paper can be linked in many ways (see the examples of the property "note") to one party in a specific period of time.
+Expresses the relationship between periodical and organisation (party). A paper can be linked in many ways (see the examples of the property "notes") to one party in a specific period of time.
 
 ### Properties
 
