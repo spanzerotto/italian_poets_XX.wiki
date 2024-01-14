@@ -72,6 +72,23 @@ WHERE {
 
 ```
 
+#### Lieu de naissance
+
+```
+
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+SELECT ?subjects ?birthPlace
+
+WHERE {
+
+?subjects  <http://purl.org/dc/terms/subject>  dbr:Category:20th-century_Italian_poets.
+?subjects  dbo:birthPlace ?birthPlace
+}
+
+```
+
 [Poètes italiens]: https://dbpedia.org/page/Category:Italian_poets
 
 [Poètes italiens du XX]: https://dbpedia.org/page/Category:20th-century_Italian_poets
