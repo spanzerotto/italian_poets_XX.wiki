@@ -21,6 +21,7 @@ La liste inclu tous les poètes italiens, donc il est nécessaire une première 
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX dbp: <http://dbpedia.org/property/>
+
 SELECT DISTINCT ?targetPoet ?birthYear
 WHERE {
 ?targetPoet <http://purl.org/dc/terms/subject>  dbr:Category:Italian_poets.
@@ -41,8 +42,8 @@ De cette recherche résultent peux de personnes. Essayons donc avec une autre li
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX dbp: <http://dbpedia.org/property/>
-SELECT ?subjects
 
+SELECT ?subjects
 WHERE {
 
 ?subjects  <http://purl.org/dc/terms/subject>  dbr:Category:20th-century_Italian_poets
@@ -62,8 +63,8 @@ Cette liste est surement plus ample de l'autre, même si pas complète: sont abs
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX dbp: <http://dbpedia.org/property/>
-SELECT ?subjects ?party
 
+SELECT ?subjects ?party
 WHERE {
 
 ?subjects  <http://purl.org/dc/terms/subject>  dbr:Category:20th-century_Italian_poets.
@@ -79,8 +80,8 @@ WHERE {
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX dbp: <http://dbpedia.org/property/>
-SELECT ?subjects ?birthPlace
 
+SELECT ?subjects ?birthPlace
 WHERE {
 
 ?subjects  dcterms:subject  dbr:Category:20th-century_Italian_poets.
