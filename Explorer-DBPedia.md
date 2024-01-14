@@ -83,7 +83,7 @@ SELECT ?subjects ?birthPlace
 
 WHERE {
 
-?subjects  <http://purl.org/dc/terms/subject>  dbr:Category:20th-century_Italian_poets.
+?subjects  dcterms:subject  dbr:Category:20th-century_Italian_poets.
 ?subjects  dbo:birthPlace ?birthPlace
 }
 
