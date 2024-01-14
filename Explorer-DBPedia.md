@@ -51,11 +51,10 @@ WHERE {
 }
 
 ```
+Cette liste étant plus ample de l'autre (même si pas complète - sont absents importants poètes, mais probablement c'est du à un traitement et structuration des données encore plutôt primitives, comme l'écriture par string et sans renvoi aux links)
+
 
 
 [Poètes italiens]: https://dbpedia.org/page/Category:Italian_poets
 
-[Poet]
-
-[Poet]: https://dbpedia.org/page/Poet
 [Poètes italiens du XX]: https://dbpedia.org/page/Category:20th-century_Italian_poets
