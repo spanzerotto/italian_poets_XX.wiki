@@ -20,7 +20,6 @@ La liste inclu tous les poètes italiens, donc il est nécessaire une première 
 
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX dbp: <http://dbpedia.org/property/>
 
 SELECT DISTINCT ?targetPoet ?birthYear
 WHERE {
@@ -40,8 +39,6 @@ De cette recherche résultent peux de personnes. Essayons donc avec une autre li
 ```
 
 PREFIX dbr: <http://dbpedia.org/resource/>
-PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX dbp: <http://dbpedia.org/property/>
 
 SELECT ?subjects
 WHERE {
@@ -62,7 +59,6 @@ Cette liste est surement plus ample de l'autre, même si pas complète: sont abs
 
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX dbp: <http://dbpedia.org/property/>
 
 SELECT ?subjects ?party
 WHERE {
@@ -79,7 +75,6 @@ WHERE {
 
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX dbp: <http://dbpedia.org/property/>
 
 SELECT ?subjects ?birthPlace
 WHERE {
