@@ -51,7 +51,7 @@ WHERE {
 }
 
 ```
-Cette liste étant plus ample de l'autre (même si pas complète - sont absents importants poètes, mais probablement c'est du à un traitement et structuration des données encore plutôt primitives, comme l'écriture par string et sans renvoi aux links)
+Cette liste est surement plus ample de l'autre, même si pas complète: sont absents des poètes, mais probablement c'est du à un traitement et structuration des données encore plutôt primitives, comme l'écriture par string et sans renvoi aux links. Pour les autres requêtes je vais donc utiliser cette liste, qui avant je n'avais pas trouvée.
 
 
 
