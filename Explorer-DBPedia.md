@@ -18,13 +18,12 @@ La liste inclu tous les poètes italiens, donc il est nécessaire une première 
 
 ```
 
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX dbp: <http://dbpedia.org/property/>
 SELECT DISTINCT ?targetPoet ?birthYear
 WHERE {
-?targetPoet <http://purl.org/dc/terms/subject>  <http://dbpedia.org/resource/Category:Italian_poets>.
+?targetPoet <http://purl.org/dc/terms/subject>  dbr:Category:Italian_poets.
      ?targetPoet dbo:birthYear ?strYear .
      BIND(xsd:integer(str(?strYear)) AS ?birthYear)
 FILTER ( (?birthYear >= 1900
@@ -46,7 +45,7 @@ SELECT ?subjects
 
 WHERE {
 
-?subjects  <http://purl.org/dc/terms/subject>  <http://dbpedia.org/resource/Category:20th-century_Italian_poets>
+?subjects  <http://purl.org/dc/terms/subject>  dbr:Category:20th-century_Italian_poets
 
 
 }
