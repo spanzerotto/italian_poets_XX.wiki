@@ -85,6 +85,21 @@ WHERE {
 
 ```
 
+#### Poètes antifascistes
+
+```
+
+PREFIX dbr: <http://dbpedia.org/resource/>
+
+SELECT ?subjects
+WHERE {
+
+?subjects  dcterms:subject  dbr:Category:20th-century_Italian_poets.
+?subjects  dcterms:subject  dbr:Category:Italian_anti-fascists.
+}
+
+```
+
 [Poètes italiens]: https://dbpedia.org/page/Category:Italian_poets
 
 [Poètes italiens du XX]: https://dbpedia.org/page/Category:20th-century_Italian_poets
