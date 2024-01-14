@@ -37,6 +37,22 @@ De cette recherche résultent peux de personnes. Essayons donc avec une autre li
 
 [Poètes italiens du XX]
 
+```
+
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+SELECT ?subjects
+
+WHERE {
+
+?subjects  <http://purl.org/dc/terms/subject>  <http://dbpedia.org/resource/Category:20th-century_Italian_poets>
+
+
+}
+
+```
+
 
 [Poètes italiens]: https://dbpedia.org/page/Category:Italian_poets
 
