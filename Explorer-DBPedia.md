@@ -14,6 +14,27 @@ Renvoi à la [page des listes]
 
 [Poètes italiens]
 
+La liste inclu tous les poètes italiens, donc il est nécessaire une première requête SPARQL pour délimiter les dates de naissance au XXème siècle
+
+```
+
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+SELECT DISTINCT ?targetPoet ?birthYear
+WHERE {
+?targetPoet <http://purl.org/dc/terms/subject>  <http://dbpedia.org/resource/Category:Italian_poets>.
+     ?targetPoet dbo:birthYear ?strYear .
+     BIND(xsd:integer(str(?strYear)) AS ?birthYear)
+FILTER ( (?birthYear >= 1900
+              && ?birthYear < 1999) ) 
+}
+ORDER BY ?targetPoet
+
+```
+De cette recherche résultent peux de personnes. Essayons donc avec une autre liste
+
 [Poètes italiens du XX]
 
 
