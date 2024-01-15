@@ -1,6 +1,6 @@
 # SQL's queries
 
-Here are some of tue queries I did using DBeaver.
+Here are some of the queries I did using DBeaver.
 
 
 ## Political periodical founded after 1900
