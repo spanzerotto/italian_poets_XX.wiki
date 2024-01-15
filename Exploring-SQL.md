@@ -91,3 +91,7 @@ SELECT p.name  , Faculty , begin_date , end_date ,o.name
 FROM studies s  join person p on pk_person = fk_person JOIN organisation o  on pk_organisation  = fk_organisation
 WHERE o."type" = 'university';
 ```
+
+Two CSV files exported from a query and a view from the SQL database can be found on the [code] page.
+
+[code]: 
