@@ -15,6 +15,15 @@ AND description LIKE '%political%'
 
 With this first query I can see which are the political magazines founded after 1900.
 
+## Number of membership to a political party
+
+```
+SELECT COUNT(fk_person) 
+FROM membership m join organisation o on fk_organisation = pk_organisation
+WHERE o."type" = "party"
+```
+This query finds the number of membership (not of people!) to a party.
+
 ## Book without editor
 
 ```
