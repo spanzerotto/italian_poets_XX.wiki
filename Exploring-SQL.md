@@ -22,7 +22,7 @@ SELECT COUNT(fk_person)
 FROM membership m join organisation o on fk_organisation = pk_organisation
 WHERE o."type" = "party"
 ```
-This query finds the number of membership (not of people!) to a party.
+This query finds the number of membership (not of people!) to a party. To find out the number of people (couting the same value -Person- as one) we should add the function ``` DISTINCT``` in the parenthesis before ``` fk_person```.
 
 ## Book without editor
 
