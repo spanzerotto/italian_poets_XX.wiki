@@ -47,6 +47,18 @@ Cette liste est surement plus ample de l'autre, même si pas complète: sont abs
 
 ### Queries
 
+#### Nombre des poètes dans la liste
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+
+SELECT (COUNT(*) as ?eff)
+WHERE { 
+?s dcterms:subject dbr:Category:20th-century_Italian_poets.
+?s a dbo:Person.
+  }
+```
+
 #### Parti politique
 
 ```
