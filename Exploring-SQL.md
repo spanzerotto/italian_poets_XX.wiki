@@ -92,6 +92,6 @@ FROM studies s  join person p on pk_person = fk_person JOIN organisation o  on p
 WHERE o."type" = 'university';
 ```
 
-Two CSV files exported from a query and a view from the SQL database can be found on the [code] page.
+Two CSV files exported from a query and a view from the SQL database can be found on the [code page].
 
-[code]: 
+[code page]: https://github.com/spanzerotto/italian_poets_XX
