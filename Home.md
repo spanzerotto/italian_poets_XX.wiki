@@ -26,11 +26,11 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 
 ### [Listes poètes]
 ### [Catalogue des informations]
-### [Modèle logique]
 
 ## Création de la base de données
 
 ### [Commentaire au modèle conceptuel]
+### [Modèle logique]
 
 ## Récuperation et analyse des données existantes
 
