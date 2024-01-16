@@ -4,19 +4,24 @@ Dans cette partie, le travail ce effectuera dans un autre database, "poets_impor
 
 [code]: https://github.com/spanzerotto/italian_poets_XX
 
-Après avoir vidé la liste "Person" dans ce nouveau database, l'étape suivante a été celle de trouver, avec une requête SPARQL, la liste DBPedia des poètes et la enregistrer dans le format CSV.
+### Personnes
+Après avoir vidé la liste "person" dans ce nouveau database, l'étape suivante a été celle de trouver, avec une requête SPARQL, la liste DBPedia des poètes et la enregistrer dans le format CSV.
 
 ```
 
 ```
+À partir de ce document CSV il a été crée une table (nommée "Liste_poètes") dans le database poets_import.db. 
 
+Après avoir verifié (et supprimé) les doublons, trouvable avec la requête
 
 ```
 SELECT s
 FROM Liste_poètes lp  
 GROUP BY s 
 HAVING COUNT(*) > 1 
-    
+```
+c'était enfin possible de remplir la liste "person" avec les données trouvées précédemment. Ensuite la table "uri_reference" a été crée et remplie, de façon telle qu'elle contient l'association entre chaque personne et son exact URI de référence.
+```    
 INSERT INTO person (name, _original_uri_)
 SELECT name, s
 FROM Liste_poètes 
@@ -24,11 +29,41 @@ FROM Liste_poètes
 INSERT INTO uri_reference (fk_person , exact_reference , fk_document )
 SELECT pk_person, _original_uri_ , 1
 FROM person p
-    
+```
+### Occupation
+
+La première étape pour individuer les occupations des personnes listés a été une requête SPARQL, dès laquelle la table "dbp_occupation" a été crée.
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs:<http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT (?s AS ?subject_uri) (dbo:occupation as ?property_uri) (?target AS ?object_uri)  (?name as ?label)
+#(COUNT(*) AS ?effectif) 
+WHERE {
+SELECT DISTINCT ?s ?target (str(?label) as ?name)
+WHERE { 
+   
+        {?s dcterms:subject dbr:Category:20th-century_Italian_poets. }
+  
+        ?s a dbo:Person;
+    dbp:birthDate | dbo:birthDate ?birthDate;
+    dbp:occupation | dbo:occupation ?target.
+?target rdfs:label ?label.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER (  LANG(?label) = 'en') 
+        }
+ORDER BY ?birthYear
+}
+```
+La table résultante a puis été inspectée.
+
+```    
 SELECT subject_uri 
 FROM dbp_occupation do 
 GROUP BY subject_uri  
 HAVING COUNT(*) > 1
+```
 
 INSERT INTO occupation (label, original_uri) 
 SELECT  label , subject_uri
@@ -47,6 +82,9 @@ FROM dbp_occupation do
 JOIN person p ON p._original_uri_ = do.subject_uri  
 JOIN occupation o ON o.original_uri = do.object_uri 
 
+```
+Enfin, la création d'une table pursuit a permis de faire l'association entre personnes et occupation.
+```
 INSERT INTO pursuit (fk_person, fk_occupation )
 SELECT p.pk_person, o.pk_occupation 
 FROM dbp_occupation do 
