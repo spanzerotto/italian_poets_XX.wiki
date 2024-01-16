@@ -4,6 +4,13 @@ Dans cette partie, le travail ce effectuera dans un autre database, "poets_impor
 
 [code]: https://github.com/spanzerotto/italian_poets_XX
 
+Après avoir vidé la liste "Person" dans ce nouveau database, l'étape suivante a été celle de trouver, avec une requête SPARQL, la liste DBPedia des poètes et la enregistrer dans le format CSV.
+
+```
+
+```
+
+
 ```
 SELECT s
 FROM Liste_poètes lp  
