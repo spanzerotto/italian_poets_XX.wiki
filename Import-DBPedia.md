@@ -8,7 +8,20 @@ Dans cette partie, le travail ce effectuera dans un autre database, "poets_impor
 Après avoir vidé la liste "person" dans ce nouveau database, l'étape suivante a été celle de trouver, avec une requête SPARQL, la liste DBPedia des poètes et la enregistrer dans le format CSV.
 
 ```
-
+    PREFIX dbr: <http://dbpedia.org/resource/>
+    PREFIX dbp: <http://dbpedia.org/property/>
+    PREFIX dbo: <http://dbpedia.org/ontology/>
+    SELECT DISTINCT ?s  (str(?label) as ?name) ?birthYear
+    WHERE {
+    SELECT DISTINCT ?s ?birthDate ?birthYear ?label
+    WHERE { 
+        {?s dcterms:subject dbr:Category:20th-century_Italian_poets. }
+        ?s a dbo:Person;
+        dbp:birthDate | dbo:birthDate ?birthDate;
+        rdfs:label ?label.
+        BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+          }
+ }
 ```
 À partir de ce document CSV il a été crée une table (nommée "Liste_poètes") dans le database poets_import.db. 
 
@@ -43,9 +56,7 @@ SELECT DISTINCT (?s AS ?subject_uri) (dbo:occupation as ?property_uri) (?target 
 WHERE {
 SELECT DISTINCT ?s ?target (str(?label) as ?name)
 WHERE { 
-   
         {?s dcterms:subject dbr:Category:20th-century_Italian_poets. }
-  
         ?s a dbo:Person;
     dbp:birthDate | dbo:birthDate ?birthDate;
     dbp:occupation | dbo:occupation ?target.
