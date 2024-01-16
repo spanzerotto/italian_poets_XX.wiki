@@ -33,6 +33,7 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 ### [Modèle logique]
 
 ## Récuperation et analyse des données existantes
+### [Explorer DBPedia]
 
 
 [Catalogue des informations]: https://github.com/spanzerotto/italian_poets_XX/wiki/Catalogue-des-informations
@@ -42,3 +43,5 @@ En effet, on peut se demander si le contexte de naissance a favorisé un positio
 [Modèle logique]: https://github.com/spanzerotto/italian_poets_XX/wiki/Mod%C3%A8le-logique
 
 [Commentaire au modèle conceptuel]: https://github.com/spanzerotto/italian_poets_XX/wiki/Commentaire-au-Mod%C3%A8le-conceptuel-(MCD)
+
+[Explorer DBPedia]: https://github.com/spanzerotto/italian_poets_XX/wiki/Explorer-DBPedia
