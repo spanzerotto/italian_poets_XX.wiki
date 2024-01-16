@@ -1,4 +1,8 @@
-## Import
+## Import dans le database
+
+Dans cette partie, le travail ce effectuera dans un autre database, "poets_import.db", qui se trouve dans la page [code] de ce repository.
+
+[code]: https://github.com/spanzerotto/italian_poets_XX
 
 ```
 SELECT s
