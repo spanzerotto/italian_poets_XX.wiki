@@ -62,3 +62,10 @@ FROM tw1
 WHERE birthYear BETWEEN tw1.begin_a AND tw1.end_a;
 ```
 Les personnes sont groupées selon leur dates de naissance dans périodes de 20 ans. J'ai opté pour 20 ans plutôt que 50 car la période totale prise en considération est seulement d'un siècle.
+
+## Export et graphique
+
+Une fois exportée cette requête en CSV c'est possible, en travaillant avec un logiciel tableur comme Excel, de créer un graphique.
+Le graphique qui illustre le nombre de personnes nées par période se trouve [ici], avec le nom "period_graph.xlxs".
+
+[ici]: https://github.com/spanzerotto/italian_poets_XX
