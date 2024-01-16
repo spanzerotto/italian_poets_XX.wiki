@@ -1,6 +1,6 @@
 # Commentaire au Modèle conceptuel (MCD)
 
-Le modèle conceptuel crée avec drawio (trouvable sur la page [code] du repository) est constitué d'un total de 15 classes d'objet, dont 6 Persistent items, 7 Temporal entities et 1 Cateogory relationship. Le commentaire au modèle conceptuel sera effectué en anglais, de façon telle de mieux suivre la terminologie appliée. 
+Le modèle conceptuel crée avec drawio (trouvable sur la page [code] du repository) est constitué d'un total de 15 classes d'objet, dont 6 Persistent items, 7 Temporal entities et 1 Cateogory relationship. 
 
 [code]: https://github.com/spanzerotto/italian_poets_XX
 
