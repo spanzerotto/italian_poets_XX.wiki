@@ -64,7 +64,8 @@ FROM dbp_occupation do
 GROUP BY subject_uri  
 HAVING COUNT(*) > 1
 ```
-
+Ensuite les données ont été insérée dans la nouvelle table "occupation".
+```
 INSERT INTO occupation (label, original_uri) 
 SELECT  label , subject_uri
 FROM dbp_occupation 
