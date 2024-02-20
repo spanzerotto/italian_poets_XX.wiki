@@ -86,8 +86,8 @@ where o."type" = 'party' and a.description = 'left'
 
 ## Superior education
 ```
-CREATE VIEW [Superior education] AS
-SELECT p.name  , Faculty , begin_date , end_date ,o.name 
+CREATE VIEW [superior_education] AS
+SELECT p.name AS person_name , Faculty , begin_date , end_date , o.name AS organisation_name
 FROM studies s  join person p on pk_person = fk_person JOIN organisation o  on pk_organisation  = fk_organisation
 WHERE o."type" = 'university';
 ```
