@@ -69,10 +69,10 @@ Transformation of some queries in views
 
 ## Contributions on political or literary magazine
 ```
-CREATE VIEW [contributions on political or literary magazines] AS 
-SELECT p2.name, description , p.name , begin_date , end_date 
+CREATE VIEW [contributions_on_political_or_literary_magazine] AS 
+SELECT p2.name AS periodical_name , description , p.name AS person_name , begin_date , end_date 
 FROM contribution c join person p on pk_person = fk_person JOIN periodical p2  on pk_periodical = fk_periodical 
-WHERE description LIKE '%political%' OR '%literary%';
+WHERE description LIKE '%political%' OR '%literary%'
 ```
 ## People in left aligned parties
 ```
