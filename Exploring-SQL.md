@@ -76,12 +76,12 @@ WHERE description LIKE '%political%' OR '%literary%'
 ```
 ## People in left aligned parties
 ```
-CREATE VIEW [People in left aligned parties] as
-SELECT p.name, o.name, m.begin_date, m.end_date 
+CREATE VIEW [people_in_left_aligned_parties] as
+SELECT p.name AS person_name, o.name AS organisation_name, m.begin_date, m.end_date 
 FROM membership m join person p on fk_person = pk_person
 JOIN organisation o on m.fk_organisation = pk_organisation
 JOIN alignement a on a.fk_organisation = pk_organisation
-where o."type" = 'party' and a.description = 'left';
+where o."type" = 'party' and a.description = 'left'
 ```
 
 ## Superior education
