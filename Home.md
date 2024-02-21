@@ -10,7 +10,7 @@ L'objectif est donc de comprendre si et comment l'aspect politique est présent 
 Partant de ce postulat, il s'agit ici de comprendre si les fondements de certains positionnements politiques, et donc les reflets possibles de ceux-ci dans les œuvres, peuvent être tracés dans le cadre d'une approche par modèle du champ.
 En effet, en identifiant les particularités de chaque expérience poétique prise en considération, on veut rechercher d'éventuelles tendances ou connexions qui unissent, voire distinguent, les poètes.
 
-En effet, on peut se demander si le contexte de naissance a favorisé un positionnement politique particulier, si la fréquentation de certaines écoles a suscité un engagement militant plus important, et si les contributions dans les revues ont été le symptôme et l'expression d'un certain consensus ou d'une certaine dissidence politique. Ces aspects doivent donc être transférés dans la production poétique des auteurs en question, afin que l'on puisse ultérieurement enquêter sur l'explicitation et la visibilité de ces attitudes.
+On peut en fait se demander si le contexte de naissance a favorisé un particulier positionnement politique, si la fréquentation de certaines écoles a suscité un engagement militant plus important, et si les contributions dans les revues ont été le symptôme et l'expression d'un certain consensus ou d'une certaine dissidence politique. Ces aspects doivent donc être transférés dans la production poétique des auteurs en question, afin que l'on puisse ultérieurement enquêter sur l'explicitation et la visibilité de ces attitudes.
 
 ## Questions de recherche
 
