@@ -37,7 +37,9 @@ On peut en fait se demander si le contexte de naissance a favorisé un particuli
 ### [Explorer DBPedia]
 ### [Import DBPedia]
 
+## [Conclusions]
 
+[Conclusions]: https://github.com/spanzerotto/italian_poets_XX/wiki/Conclusions
 [Catalogue des informations]: https://github.com/spanzerotto/italian_poets_XX/wiki/Catalogue-des-informations
 
 [Listes poètes]: https://github.com/spanzerotto/italian_poets_XX/wiki/Listes-po%C3%A8tes
