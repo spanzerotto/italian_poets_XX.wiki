@@ -5,8 +5,9 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 
 ## Objets (avec proprieté)
 
-### Personne: informations biographiques des poètes (et autres ev. acteurs)
+### Personne
 ----------
+Informations biographiques des individus
 * Prénom
 * Nom
 * Date de naissance
@@ -16,23 +17,26 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Activité politique: adhésion à un parti politique?
 * Contribution sur périodiques: est-ce que l'auteur à publié des écrits sur des revues, journaux, ou autre type de périodiques?
 
-### Lieu: lieux géographiques 
+### Lieu
 ----------
+Lieux géographiques 
 * Nom
 * Type
 * Région
 * Latitude
 * Longitude
 
-### Institution: organisation d'études 
+### Institution
 ----------
+Organisation d'études 
 * Nom
 * Type
 * Siège
 * Fondation
 
-### Ouvrage: ouvrage littéraire 
+### Ouvrage
 ----------
+Ouvrage littéraire
 * Titre
 * Éditeur
 * Année
@@ -40,14 +44,16 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 * Type: à definir le genre de ouvrage (réceuil de poèmes, roman, essai critique, etc.)
 * _Série: est-ce que l'oeuvre fait partie d'une série, d'une collection?_
 
-### Maison d'édition: entité qui a publié les ouvrages
+### Maison d'édition
 ----------
+Entité qui a publié les ouvrages
 * Nom
 * Siège
 * Année de fondation
 
-### Périodique: organe de diffusion en papier publiant des contributions (articles) de diverses personnes
+### Périodique
 ----------
+Organe de diffusion en papier publiant des contributions (articles) de diverses personnes
 * Nom
 * Année de fondation
 * Fin publication
@@ -56,8 +62,9 @@ Dans ce catalogue sont exposées les principaux classes d'objets qui ont été i
 
 **Attention**: Les périodiques pris en compte sont uniquement ceux qui dans la page Wikipedia de l'auteur ont un lien URL direct. Périodiques mentionnés mais disposant pas de ce lien n'ont pas été objet de l'enquête.
 
-### Parti politique: entité politique qui se active dans la société pour l'améliorer selon ses propres principes, valeurs et visions
+### Parti politique
 ----------
+Entité politique qui se active dans la société pour l'améliorer selon ses propres principes, valeurs et visions
 * Nom
 * Sigle
 * Collocation: quelle est l'orientation politique?
