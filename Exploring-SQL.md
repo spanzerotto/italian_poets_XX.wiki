@@ -36,7 +36,7 @@ From this query results all the bibliographic objects that weren't published by 
 ## Studies
 
 ```
-SELECT p.name , o.name, Faculty , begin_date , end_date
+SELECT p.name AS person_name, o.name AS organisation_name, Faculty , begin_date , end_date
 FROM studies s  join person p on pk_person = fk_person JOIN organisation o  on pk_organisation  = fk_organisation
 WHERE o."type" = 'university' 
 ````
@@ -46,7 +46,7 @@ This query shows the details of the school formation of which author: it illustr
 ## People writing on literary or political periodical
 
 ```
-SELECT p2.name, description , p.name , begin_date , end_date 
+SELECT p2.name AS periodical_name, description , p.name AS person_name, begin_date , end_date 
 FROM contribution c join person p on pk_person = fk_person JOIN periodical p2  on pk_periodical = fk_periodical 
 WHERE description LIKE '%political%' OR '%literary%'
 ```
@@ -55,7 +55,7 @@ This query illustrate which person contribued to a newspaper of political or lit
 
 ## People in a left party
 ```
-SELECT p.name, o.name, m.begin_date, m.end_date 
+SELECT p.name AS person_name, o.name AS organisation_name, m.begin_date, m.end_date 
 FROM membership m join person p on fk_person = pk_person
 JOIN organisation o on m.fk_organisation = pk_organisation
 JOIN alignement a on a.fk_organisation = pk_organisation
